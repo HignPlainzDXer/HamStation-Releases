@@ -1,7 +1,68 @@
 # HamStation
 
-Download HamStation-Setup-0.64.exe below and run it. It installs over your current HamStation and keeps your logbook and settings.
+Download HamStation-Setup-0.66.exe from the [Releases page](../../releases/latest) and run it. It installs over your current HamStation and keeps your logbook and settings.
 ----------------------------------------------------------------------
+HamStation 0.66
+
+New Propagation and Beacons tabs, a DX cluster that stays connected, and a CW decoder that keeps going after you transmit.
+
+New:
+- Propagation tab: where signals from your area are being heard right now, band by band and region by region, from PSK Reporter and your cluster. Click a box to see the stations, click a station to tune.
+- Beacons tab: the 18 NCDXF/IARU beacons on a map and in a list, with who is sending on each band right now, a countdown to every beacon, and which ones your cluster has just heard. Click a time to tune there.
+- Cluster list: shows the state or province for US and Canadian stations (from QRZ, so it needs your QRZ login) and for POTA parks.
+- Cluster list: each station shows once per band with its latest spot, the band and mode filters look back up to 3 hours, and "Hide skimmers" leaves only spots sent by people.
+- Cluster list follows your VFO: spots on your frequency light up green, and sorted by kHz it works like a band map.
+- Contests: a decoded call you've already worked shows in red on the CW screen.
+- Macros can greet by time of day (GM, GA, GE) and use the other operator's name.
+- CW tab: a "Didn't decode" button saves the last minute of audio on your PC when the decoder misses a signal.
+- FT-891: a DIM slider for the radio's display.
+
+Fixes:
+- DX cluster: many internet providers block the port HamStation used for VE7CC. It now uses one that works, changing servers takes effect right away, and if your server is down it switches to a backup by itself (you can turn that off in Settings).
+- CW decoder: it could stop decoding after you transmitted. Fixed.
+- CW decoder and the CW send line clear when you change frequency or click a spot.
+- Panadapter no longer flips back and forth between band segments.
+- The station deck now shows only in the Boatanchor layout.
+
+73 de K0BF
+
+----------------------------------------------------------------------
+
+HamStation 0.65
+
+New looks, a station deck, and fixes:
+
+- Six new skins, each with its own fonts and its own layout: Amber CRT, Deep Sea, Synthwave, Tactical, Boatanchor and Arctic. Pick one in Settings -> Look. The waterfall has matching colours.
+- Layout picker (Settings -> Look -> Layout): put the radio on the right, the scope on top, the logger across the top and more. Each skin has its own layout; pick one here to keep it whatever the skin.
+- Station deck: the empty space under the radio panel now shows your last QSOs (click one to edit it), spots on the band you're on (click to tune), band conditions and an optional big S-meter. Choose the cards with its gear button. It only shows when there's room.
+- Digi Modes: common PSK, RTTY and SSTV frequencies for each band, click to tune.
+
+Fixes:
+- CW pitch: changing it now sets the radio's pitch too, so it no longer jumps back to 700 Hz.
+- CW decoder: a station's text stays on screen while you're in a QSO with it (receiving or sending), and is only cleared after a while with nothing heard or sent.
+- Callsign lookup waits until you've finished typing, so typing K0BF no longer fills the form with K0B's details.
+- SSTV auto mode no longer starts false pictures from WSPR, carriers or data signals.
+
+73 de K0BF
+
+----------------------------------------------------------------------
+
+HamStation 0.64.1
+
+SSTV improvements and a fix:
+
+- Auto mode: a picture whose VIS header was missed (weak, or lost in QRM) now starts by itself in the right mode, found from its line sync, and is read from its very first line: the receiver keeps the audio and follows the picture back to where it began, so it isn't cut in half. It works in all modes: Martin, Scottie, Robot and PD. The Auto box is next to Keep listening (on by default).
+- The next picture clears the window: when a new picture's header is heard, the one coming in is saved and ended there, and the new one starts in a clean window. A picture you started late now ends when its transmission ends, without the next one or noise tacked onto the bottom.
+- Clear button: empties the receive window and throws away the picture coming in (Skip still ends it and keeps it).
+- CW ID: after each picture you send, a CW ID (DE {MYCALL} by default, 20 WPM) is keyed as a tone. Turn it off, change the text, or change the speed under the Send buttons.
+
+Fix:
+- SSTV receive no longer stops working after you leave the Digi Modes tab and come back.
+
+73 de K0BF
+
+----------------------------------------------------------------------
+
 HamStation 0.64
 
 New:
