@@ -1,7 +1,22 @@
 # HamStation
 
-Download HamStation-Setup-0.66.exe from the [Releases page](../../releases/latest) and run it. It installs over your current HamStation and keeps your logbook and settings.
+Download HamStation-Setup-0.66.1.exe from the [Releases page](../../releases/latest) and run it. It installs over your current HamStation and keeps your logbook and settings.
 ----------------------------------------------------------------------
+HamStation 0.66.1
+
+The user manual is now part of HamStation.
+
+New:
+- ? Manual button, beside Main Settings: opens the user manual in your web browser. It works without an internet connection, has a search box and a contents list, and always matches your version.
+- The manual is updated for everything up to this version, with new pictures: RTTY, PSK and SSTV, the Propagation and Beacons tabs, hotkeys and foot pedal PTT, the voice keyer, pop-out windows, and the new skins and layouts.
+- The manual now explains that the FT8 Call Roster works without WSJT-X, and how to turn on HamStation's own FT8 decoder (Main Settings -> Digital -> FT8 decoder).
+
+Everything else is the same as 0.66.
+
+73 de K0BF
+
+----------------------------------------------------------------------
+
 HamStation 0.66
 
 New Propagation and Beacons tabs, a DX cluster that stays connected, and a CW decoder that keeps going after you transmit.
